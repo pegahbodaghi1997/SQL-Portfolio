@@ -1,0 +1,17 @@
+
+import clickhouse_connect
+import pandas as pd
+ 
+client = clickhouse_connect.get_client(host='',
+                                       port=,
+                                       user='',
+                                       password='',
+                                       database='')
+ 
+#put the query in the text string
+text=f'''
+ 
+'''
+result = client.query(text)
+df=result.result_rows
+df=pd.DataFrame(df, columns=result.column_names)
